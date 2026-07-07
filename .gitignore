@@ -1,0 +1,11 @@
+.env
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.db
+telecom-chatbot/telecom.db
+telecom-chatbot/chatbot/app/db/telecom.db
+.ipynb_checkpoints/
